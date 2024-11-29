@@ -15,6 +15,7 @@ public class Find_duplicate_words_in_a_string {
 		String a = "gaurav is running and gaurav is also sleeping and gaurav is running with bat";
 		String s[] = a.split("\\s+");
 		
+		// map
 		HashMap<String,Integer> hs = new HashMap<String,Integer>();
 		
 		for(String i : s) {
